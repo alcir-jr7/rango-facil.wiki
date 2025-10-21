@@ -11,7 +11,7 @@ Este projeto se refere à interface principal do "Rango Fácil" (nome temporári
 O usuário principal da plataforma. Todo mundo que acessa a plataforma é automaticamente um cliente.
 
 Funcionalidades:
-- [Cadastro](cadastro.md) / Login
+- [Cadastro](Cadastro) / Login
 - Listar produtos
 - Buscar produto
 - Comprar produto
