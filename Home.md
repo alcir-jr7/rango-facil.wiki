@@ -15,6 +15,7 @@ Funcionalidades:
 - Listar produtos
 - Buscar produto
 - Comprar produto
+- Fazer Pedido
 - Acessar carteira virtual
 - Solicitar acesso como vendedor
 
@@ -29,7 +30,7 @@ Funcionalidades:
 #### Vendedor (*extends Cliente*)
 - Dashboard
 - Listar / Adicionar / Remover / Atualizar produtos
-- Histórico de produtos / vendas
+- Histórico de produtos / vendas (pedidos)
 - Disponível / não disponível
   - Quantidade disponível / está disponível ou não
 
