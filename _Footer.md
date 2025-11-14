@@ -1,3 +1,5 @@
+
+***
 # Reunião — Aplicação de Identidade Visual (CRUD: Lojas, Usuários e Produtos) # 
 
 ### No dia 10/11/2025 
