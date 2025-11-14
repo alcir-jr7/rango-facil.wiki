@@ -1,6 +1,7 @@
 # Reunião — Aplicação de Identidade Visual (CRUD: Lojas, Usuários e Produtos) # 
 
-No dia 10/11/2025 
+### No dia 10/11/2025 
+### Participantes: Karolayne firmino & Marília gabriela
 
 Durante a reunião, foi discutido o processo de implementação da identidade visual do projeto nas interfaces relacionadas às operações de criação, leitura, atualização e exclusão (CRUD) dos módulos de Lojas, Usuários e Produtos.
 Foram alinhados os seguintes pontos principais:
